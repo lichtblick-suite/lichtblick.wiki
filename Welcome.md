@@ -4,6 +4,9 @@ Here you will find all the information you need to go through lichtblick, a foxg
 ## Overview
 Lichtblick empowers robotics teams to explore, collaborate on, and interpret their robots' data, enabling smarter iterations and faster development.
 
+![image](https://github.com/user-attachments/assets/4a8f6693-2137-4431-a606-b44bab252745)
+
+
 ## Workflows
 Lichtblick offers a comprehensive suite of developer tools for every stage of robotics development.
 
