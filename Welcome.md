@@ -1,4 +1,4 @@
-# Welcome to the lichtblick wiki!
+# Introducing you to the lichtblick wiki!
 Here you will find all the information you need to go through lichtblick, a foxglove studio open-source fork.
 
 ## Overview
