@@ -50,4 +50,43 @@ Lichtblick supports Windows, macOS, and Linux on both web and desktop platforms.
 
 For the web application, use Chrome v111 or later.
 
-For the desktop application, download the latest version for your operating system - check our latest release
+For the desktop application, download the latest version for your operating system - check our latest release.
+
+# Playback
+
+When visualizing local or remote data files, you can navigate their contents using the playback controls.
+
+![{58E45445-D716-4C49-8B61-BE76363797AB}](https://github.com/user-attachments/assets/d6acd218-898a-4596-a59a-ec787d71944b)
+
+## Message Ordering
+
+Lichtblick orders and plays messages based on their log time. Log time typically refers to when the message was recorded but can be set to the timestamp that best reflects the reality you wish to visualize for time-critical signals. It's important to choose your log times carefully and consider sources of time skew such as network latency, batching, and buffering.
+
+Robotics data is often associated with other timestamps, in addition to the log time. The Plot and State Transitions panels can be configured to order data using alternative timestamp fields:
+![{B1E6DE5F-E32A-4131-9152-0EE5119F245D}](https://github.com/user-attachments/assets/5cadec1f-3728-4f61-9c67-bca95cda2739)
+
+## Message Loading
+
+Lichtblick optimizes how it loads complex robotics data for more streamlined seeking and playback.
+
+**Message "lookback"** <br>
+When seeking to an arbitrary point in your loaded data, it's unlikely that every topic you are visualizing has a message at exactly the time you jumped to. To ensure that your layout still displays reasonable data, Lichtblick performs a "lookback" on your data. It looks for the most recent message on each subscribed topic, ensuring that even when seeking to an arbitrary point, Lichtblick will still display reasonable data for all the panels in your layout.
+
+**Latched Topics** <br>
+By default, ROS 1 .bag files, MCAP files, and Lichtblick data streams will play back using message latching. When seeking within your data, Lichtblick fetches the last message on all subscribed topics, even if they occurred multiple minutes before your seek location. Every panel in the layout will then automatically display the last data it saw for that topic, even if that data is infrequently published or was not published at that exact moment in time. Message latching allows panels to accurately display data from infrequently published topics, even while seeking around to multiple points in your data at random.
+
+**Preloading**<br>
+While most Lichtblick panels display just the most recent message for a given topic, others like the Plot and Map panels benefit from visualizing messages across the data's entire time range. Preloading data allows these panels to access all their historical data throughout playback, making it easier to spot anomalies, summarize robot behavior, and recognize trends and patterns.
+
+Even panels that visualize their most recently seen data can benefit from preloading. For example, the 3D panel preloads its transform messages to accurately position its markers. Robots often have many coordinate frames (e.g., joints of a robot arm, cameras on a self-driving car), each with their own markers. To render markers from different frames in a single 3D scene, the panel needs to use transforms to calculate the position of these visual elements in a common coordinate space. Since transforms accumulate and update over time, preloading ensures that the 3D panel has access to all necessary transform data for accurate visualization.
+
+## Shortcuts
+
+Space - pause or play<br>
+shift + ⬅️ - seek backward 10ms <br>
+shift + ➡️ - seek forward 10 ms <br>
+⬅️ - seek backward 100ms <br>
+➡️ - seek forward 100ms <br>
+Alt + ⬅️ - seek backward 500ms
+Alt + ➡️ - seek forward 500ms
+
