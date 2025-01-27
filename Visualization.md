@@ -24,24 +24,24 @@ Lichtblick's interface is designed for intuitive navigation:
 
 ![{D3195C34-85E3-4D29-B614-7EFC9A57EA00}](https://github.com/user-attachments/assets/07f8e2d8-5b30-41d6-ab43-88e35af8dffe)
 
-App Menu: Connect to a data source, toggle sidebars, or access resources.
-Add Panel: Add a new panel to your current layout.
-Layout Menu: Save your workspace view as a layout and share it with teammates.
-Left Sidebar: Edit panel settings, view data source topics, and troubleshoot connection issues.
-Right Sidebar: Set layout-wide variables, view playback metrics, and manage extensions.
+**App Menu**: Connect to a data source, toggle sidebars, or access resources.<br>
+**Add Panel**: Add a new panel to your current layout.<br>
+**Layout Menu**: Save your workspace view as a layout and share it with teammates.<br>
+**Left Sidebar**: Edit panel settings, view data source topics, and troubleshoot connection issues.<br>
+**Right Sidebar**: Set layout-wide variables, view playback metrics.<br>
 
 ## Sidebars
 
-*Panel sidebar<br>
+**Panel sidebar**<br>
 Edit settings for any selected panel
 
-*Topics sidebar <br>
+**Topics sidebar** <br>
 View all topics available in the data source, along with their data types and message rates
 
-*Problems sidebar <br>
+**Problems sidebar** <br>
 See a list of playback errors to troubleshoot
 
-*Variables sidebar <br>
+**Variables sidebar** <br>
 set layout-wide variables that can be used in different panels with the message path syntax
 
 ## System Requirements
