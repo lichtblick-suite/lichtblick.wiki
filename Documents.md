@@ -1,5 +1,8 @@
 Lichtblick empowers robotics teams to efficiently explore, collaborate on, and interpret their robots' data, leading to smarter iterations and faster development cycles.
 
+![{C0380006-88BA-47B5-A766-CAD422A1DF25}](https://github.com/user-attachments/assets/94609fb1-0bfa-49c7-8d07-9e846ebc9d9f)
+
+
 # Workflows
 
 Lichtblick offers a comprehensive suite of developer tools tailored for each phase of the robotics development lifecycle:
