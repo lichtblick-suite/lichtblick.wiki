@@ -7,12 +7,18 @@ Lichtblick offers a comprehensive suite of visualization tools to help you analy
 To begin visualizing your data, connect to a data source and open a panel.
 
 **Open Data Source:**
-* Click "Open data source" in the dashboard or left-hand menu.
+* Click "Open data source" in the left-hand menu.
 * Choose from available options: live data or local file.
+
+![image](https://github.com/user-attachments/assets/293c2c11-ddb0-4fe2-a892-46b5b4499412)
 
 **Opening a Panel:**
 * Click "Add panel" in the dashboard or left-hand menu.
 * Select the desired panel type (e.g., 3D, Raw Message, Image).
+
+![{947F70A7-518D-4743-AE70-BDD041E32E12}](https://github.com/user-attachments/assets/f880582e-205d-49d6-88b5-27dca7948efe)<br>
+![{761994DA-2C6F-40CF-8DE6-D8996C3B0A77}](https://github.com/user-attachments/assets/b0539e7b-ed89-42de-9f14-3b68ae94b969)
+
 
 ## Desktop-only features
 
