@@ -11,6 +11,7 @@ Connect to a live data source or load local and imported files to visualize thei
 
 **Use Case**
 Live data "open connection" - inspect real-time data from an active robotics stack or a remote source (e.g. S3 bucket)
+
 _Supported Formats_
 ROS 1, ROS 2, Custom, MCAP, Velodyne
 
