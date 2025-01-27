@@ -23,3 +23,9 @@ Once connected, Lichtblick will display the data source's topics in the sidebar:
 
 ![image](https://github.com/user-attachments/assets/9126e6c5-8a7c-4383-8b08-b0943809b5da)
 
+
+# Live Sources
+
+Connect to live data sources using Lichtblick's WebSocket, Rosbridge, and Velodyne Lidar integrations. Additionally, you can load remote data files via URL.
+
+## Supported Formats
