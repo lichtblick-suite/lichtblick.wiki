@@ -8,10 +8,10 @@ Lichtblick empowers robotics teams to efficiently explore, collaborate on, and i
 Lichtblick offers a comprehensive suite of developer tools tailored for each phase of the robotics development lifecycle:
 
 **Recording**
-> Capture multimodal data across various supported encoding formats, including MCAP, ROS 1, ROS 2, Protobuf, and more.
+> * Capture multimodal data across various supported encoding formats, including MCAP, ROS 1, ROS 2, Protobuf, and more.
 
 **Ingestion**
-> Import recordings from local devices and Edge Sites into a centralized cloud repository for streamlined access.
+> * Import recordings from local devices and Edge Sites into a centralized cloud repository for streamlined access.
 
 **Processing**
 > * Organize imported data recordings by device, timestamp, and topic for structured analysis.
