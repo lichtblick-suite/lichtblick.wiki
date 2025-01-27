@@ -36,3 +36,17 @@ Lichtblick supports the following formats for live data connections:
 ## Limitations
 When connecting to a live robotics stack, each connection type offers different capabilities:
 ![{97721EB4-9D11-4827-95B7-B65293AED243}](https://github.com/user-attachments/assets/13ff0d62-b8ab-40cc-8076-75fabf11ebac)
+
+#Local Data
+
+Lichtblick enables you to load local data files for visualization.
+
+## Supported formats
+![{A86AB2E4-ECBA-4364-9D41-D26102BC04D7}](https://github.com/user-attachments/assets/c7596638-9aaf-45da-b94e-6650b5387f46)
+
+## Getting Started
+
+To load local files for visualization, you can:
+* Click "Open local file..." in the dashboard or left-hand menu.
+* Open or drag-and-drop the file from your operating system's file manager (desktop only).
+
