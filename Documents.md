@@ -14,9 +14,9 @@ Lichtblick offers a comprehensive suite of developer tools tailored for each pha
 > Import recordings from local devices and Edge Sites into a centralized cloud repository for streamlined access.
 
 **Processing**
-> Organize imported data recordings by device, timestamp, and topic for structured analysis.
-> Implement retention policies to effectively manage your team's data storage.
-> Set up webhooks to seamlessly integrate with your existing data pipeline.
+> * Organize imported data recordings by device, timestamp, and topic for structured analysis.
+* > Implement retention policies to effectively manage your team's data storage.
+* > Set up webhooks to seamlessly integrate with your existing data pipeline.
 
 **Visualization**
 > Stream imported data to Lichtblick and third-party tools like Jupyter Notebooks for comprehensive analysis.
