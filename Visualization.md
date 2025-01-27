@@ -6,8 +6,8 @@ Lichtblick offers a comprehensive suite of visualization tools to help you analy
 
 To begin visualizing your data, connect to a data source and open a panel.
 
-**Connecting to a Data Source:**
-* Click "Connect to a data source" in the dashboard or left-hand menu.
+**Open Data Source:**
+* Click "Open data source" in the dashboard or left-hand menu.
 * Choose from available options: live data or local file.
 
 **Opening a Panel:**
