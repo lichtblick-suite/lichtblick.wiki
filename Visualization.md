@@ -16,7 +16,14 @@ To begin visualizing your data, connect to a data source and open a panel.
 
 ## Desktop-only features
 
+Connecting to data
+* open a native ROS 1 connection
+* connect to a Velodyne LIDAR hardware
+* load local URDF and mesh resources in your 3D panel using package:// prefixed in the URLs
 
+Extensions
+* Install via registry
+* Install locally 
 
 ## Interface Overview
 
