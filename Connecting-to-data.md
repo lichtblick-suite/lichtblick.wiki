@@ -5,7 +5,7 @@ To begin visualizing data, navigate to the Lichtblick dashboard and and select a
 ![image](https://github.com/user-attachments/assets/1fc86bc9-1f8a-4140-87b0-2c00c9531598)
 
 
-## Data Sources
+# Data Sources
 
 Connect to a live data source or load local and imported files to visualize their data.
 
@@ -37,7 +37,7 @@ Lichtblick supports the following formats for live data connections:
 When connecting to a live robotics stack, each connection type offers different capabilities:
 ![{97721EB4-9D11-4827-95B7-B65293AED243}](https://github.com/user-attachments/assets/13ff0d62-b8ab-40cc-8076-75fabf11ebac)
 
-#Local Data
+# Local Data
 
 Lichtblick enables you to load local data files for visualization.
 
