@@ -71,7 +71,7 @@ When visualizing local or remote data files, you can navigate their contents usi
 
 ![{58E45445-D716-4C49-8B61-BE76363797AB}](https://github.com/user-attachments/assets/d6acd218-898a-4596-a59a-ec787d71944b)
 
-# Message Ordering
+## Message Ordering
 
 Lichtblick orders and plays messages based on their log time. Log time typically refers to when the message was recorded but can be set to the timestamp that best reflects the reality you wish to visualize for time-critical signals. It's important to choose your log times carefully and consider sources of time skew such as network latency, batching, and buffering.
 
@@ -102,4 +102,55 @@ shift + ➡️ - seek forward 10 ms <br>
 ➡️ - seek forward 100ms <br>
 Alt + ⬅️ - seek backward 500ms
 Alt + ➡️ - seek forward 500ms
+
+# Message schemas
+
+## Introduction
+Lichtblick requires incoming messages to conform to specific structures for proper visualization. Utilizing schemas allows you to fully leverage the platform's built-in visualizations.
+
+**Supported Formats**
+* Protobuf
+* JSON schema
+* ROS 1
+* ROS 2
+* TypeScript
+* FlatBuffers
+
+If you've already developed custom messages, you can transform them into Lichtblick-supported schemas using a message converter extension.
+
+
+# **WIP**
+
+## Protobuf and JSON schema
+
+
+--------------------------------
+-------------------------------
+---------------------------------
+-------------------------------
+
+# Layouts
+
+
+# Panels
+
+
+# Variables
+
+
+# Message path syntax
+
+# Extensions
+
+# Shareable links
+
+
+# Open via CLI
+
+
+# Shortcuts
+
+
+# Annotate ROS enum fields
+
 
