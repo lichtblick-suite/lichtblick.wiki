@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 Lichtblick offers a comprehensive suite of visualization tools to help you analyze and interpret your robotics data effectively.
 
@@ -65,13 +65,13 @@ For the web application, use Chrome v111 or later.
 
 For the desktop application, download the latest version for your operating system - check our latest release.
 
-## Playback
+# Playback
 
 When visualizing local or remote data files, you can navigate their contents using the playback controls.
 
 ![{58E45445-D716-4C49-8B61-BE76363797AB}](https://github.com/user-attachments/assets/d6acd218-898a-4596-a59a-ec787d71944b)
 
-## Message Ordering
+# Message Ordering
 
 Lichtblick orders and plays messages based on their log time. Log time typically refers to when the message was recorded but can be set to the timestamp that best reflects the reality you wish to visualize for time-critical signals. It's important to choose your log times carefully and consider sources of time skew such as network latency, batching, and buffering.
 
