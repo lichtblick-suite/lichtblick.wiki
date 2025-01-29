@@ -100,7 +100,7 @@ shift + ⬅️ - seek backward 10ms <br>
 shift + ➡️ - seek forward 10 ms <br>
 ⬅️ - seek backward 100ms <br>
 ➡️ - seek forward 100ms <br>
-Alt + ⬅️ - seek backward 500ms
+Alt + ⬅️ - seek backward 500ms <br>
 Alt + ➡️ - seek forward 500ms
 
 # Message schemas
