@@ -65,7 +65,7 @@ For the web application, use Chrome v111 or later.
 
 For the desktop application, download the latest version for your operating system - check our latest release.
 
-# Playback
+## Playback
 
 When visualizing local or remote data files, you can navigate their contents using the playback controls.
 
