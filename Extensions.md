@@ -137,10 +137,10 @@ export function activate(extensionContext: ExtensionContext): void {
 
       // Access the threshold setting for the current topic
       const config = event.topicConfig as Config | undefined;
-      const threshold = config?.threshold ?? 0; // Default to 0 if no threshold is set
+      const threshold = config?.threshold;
 
       // Filter messages based on the threshold
-      if (msg.value > threshold) {
+      if (threshold && msg.value > threshold) {
         return { value: msg.value }; // Forward the message if it exceeds the threshold
       }
 
@@ -193,7 +193,7 @@ extensionContext.registerMessageConverter({
 
       // Access the threshold setting for the current topic
       const config = event.topicConfig as Config | undefined;
-      const threshold = config?.threshold ?? 0; // Default to 0 if no threshold is set
+      const threshold = config?.threshold;
 
       // Filter messages based on the threshold
       if (msg.value > threshold) {
