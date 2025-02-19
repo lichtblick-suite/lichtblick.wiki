@@ -111,56 +111,97 @@ When implementing this interface:
 
 
 ```typescript
-interface MyPanelSettings {
-  threshold: number;
-  enableFeature: boolean;
+type Schema1Schema = {
+  value: number;
 }
 
-const myPanelSettings: PanelSettings<MyPanelSettings> = {
-  settings: (config) => ({
-    fields: {
-      threshold: {
-        input: "number",
-        value: config?.threshold,
-        label: "Threshold Value",
-      },
-      enableFeature: {
-        input: "boolean",
-        value: config?.enableFeature,
-        label: "Enable Feature",
-      },
-    },
-  }),
+type Schema2Schema = {
+  value: number;
+}
 
-  handler: (action, config) => {
-    if (action.action === "update") {
-      if (action.payload.path[1] === "threshold") {
-        // Ensure threshold is between 0 and 1
-        config.threshold = Math.max(0, Math.min(1, action.payload.value));
-      } else if (action.payload.path[1] === "enableFeature") {
-        config.enableFeature = action.payload.value;
+// Define the configuration type
+type Config = { threshold: number };
+
+// Helper function to cast PanelSettings to the correct type
+const generatePanelSettings = <T>(obj: PanelSettings<T>) =>
+  obj as PanelSettings<unknown>;
+
+export function activate(extensionContext: ExtensionContext): void {
+
+  // Register the message converter
+  extensionContext.registerMessageConverter({
+    fromSchemaName: "schema1",
+    toSchemaName: "schema2",
+
+    converter: (msg: Schema1Schema, event): Schema2Schema | undefined => {
+
+      // Access the threshold setting for the current topic
+      const config = event.topicConfig as Config | undefined;
+      const threshold = config?.threshold ?? 0; // Default to 0 if no threshold is set
+
+      // Filter messages based on the threshold
+      if (msg.value > threshold) {
+        return { value: msg.value }; // Forward the message if it exceeds the threshold
       }
-    }
-  },
 
-  defaultConfig: {
-    threshold: 0.5,
-    enableFeature: true,
-  },
-};
+      return undefined; // Ignore the message if it doesn't meet the threshold
+    },
+    // Define the settings for the threshold
+    panelSettings: {
+      ThresholdPanel: generatePanelSettings({
+        settings: (config) => ({
+          fields: {
+            threshold: {
+              label: "Threshold Value",
+              input: "number",
+              value: config?.threshold,
+              placeholder: "Enter a threshold value",
+            },
+          },
+        }),
+
+        handler: (action, config) => {
+          if (config == undefined) {
+            return;
+          }
+
+          // Update the threshold setting when the user changes it in the UI
+          if (
+            action.action === "update" &&
+            action.payload.path[2] === "threshold"
+          ) {
+            config.threshold = action.payload.value as number;
+          }
+        },
+        defaultConfig: {
+          threshold: 0.5, // Default threshold value
+        },
+      }),
+    },
+  });
+}
 ```
 
 #### Use Case
 This interface is typically used when registering a message converter:
 ```typescript
-ctx.registerMessageConverter({
+extensionContext.registerMessageConverter({
   fromSchemaName: "schema1",
   toSchemaName: "schema2",
-  converter: (msg) => transformMessage(msg),
-  panelSettings: {
-    MyPanel: myPanelSettings,
-  },
-});
+
+  converter: (msg: Schema1Schema, event): Schema2Schema | undefined => {
+
+      // Access the threshold setting for the current topic
+      const config = event.topicConfig as Config | undefined;
+      const threshold = config?.threshold ?? 0; // Default to 0 if no threshold is set
+
+      // Filter messages based on the threshold
+      if (msg.value > threshold) {
+        return { value: msg.value }; // Forward the message if it exceeds the threshold
+      }
+
+      return undefined; // Ignore the message if it doesn't meet the threshold
+},
 ```
 
 ---
@@ -171,4 +212,4 @@ The `PanelSettings<ExtensionSettings>` interface provides a structured way to:
 3. Handle user interactions with the settings.
 4. Provide default values for the settings.
 
-By implementing this interface, you enable users to configure your panel or converter dynamically, making it more flexible and adaptable to different use cases.
+By implementing this interface, you enable users to configure their panel or converter dynamically, making it more flexible and adaptable to different use cases.
